@@ -1,4 +1,4 @@
-FROM node:26.15.0 AS builder
+FROM node:26.15.1 AS builder
 
 WORKDIR /bot
 
@@ -25,7 +25,7 @@ RUN npm run build
 RUN npm prune --production
 
 # Production stage
-FROM node:26.15.0
+FROM node:26.15.1
 
 WORKDIR /bot
 
